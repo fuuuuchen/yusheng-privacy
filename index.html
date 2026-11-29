@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>雨生 · 隐私政策</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --text: #2b2620;
+    --text2: #5c5348;
+    --hint: #8a7e70;
+    --accent: #b8843a;
+    --line: #e8e0d3;
+    --bg: #fdfaf5;
+    --card: #ffffff;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+                 "Microsoft YaHei", "Source Han Sans SC", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.85;
+    font-size: 16px;
+    padding: 0 20px;
+  }
+
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 56px 0 80px;
+  }
+
+  header {
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 24px;
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+  }
+
+  .meta {
+    font-size: 13.5px;
+    color: var(--hint);
+    letter-spacing: 0.3px;
+  }
+
+  .meta span { margin-right: 18px; }
+
+  h2 {
+    font-size: 19px;
+    font-weight: 600;
+    margin: 38px 0 14px;
+    color: var(--text);
+  }
+
+  h2::before {
+    content: attr(data-n);
+    color: var(--accent);
+    margin-right: 8px;
+    font-weight: 500;
+  }
+
+  p { margin-bottom: 12px; color: var(--text2); }
+
+  ol, ul {
+    margin: 0 0 14px 0;
+    padding-left: 1.6em;
+    color: var(--text2);
+  }
+
+  li { margin-bottom: 8px; }
+
+  li::marker { color: var(--accent); }
+
+  .lead {
+    color: var(--text);
+    font-size: 16.5px;
+    font-weight: 500;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  .card ol, .card ul { margin-bottom: 0; }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--hint);
+    text-align: center;
+    letter-spacing: 0.3px;
+  }
+
+  @media (max-width: 480px) {
+    body { font-size: 15.5px; padding: 0 16px; }
+    .wrap { padding: 36px 0 56px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 17.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>雨生 · 隐私政策</h1>
+    <div class="meta">
+      <span>更新日期：2026-11-27</span>
+      <span>生效版本：1.0</span>
+    </div>
+  </header>
+
+  <h2 data-n="一、">我们收集什么</h2>
+  <p class="lead">雨生不收集你的任何个人信息。</p>
+  <p>本应用不注册账号、不读取通讯录、不获取位置、不采集设备标识符、不做使用统计、不上报崩溃日志。</p>
+
+  <h2 data-n="二、">数据存在哪里</h2>
+  <p>以下数据全部只保存在你手机上的本应用私有目录里，<strong>不上传任何服务器</strong>：</p>
+  <div class="card">
+    <ol>
+      <li>你填写的模型 API Key —— 经系统密钥库加密后存储，应用自身也无法导出明文；</li>
+      <li>你导入的人设与记忆文本；</li>
+      <li>你和角色之间的聊天记录；</li>
+      <li>角色写的日记；</li>
+      <li>表情包图片（由你从相册主动添加）。</li>
+    </ol>
+  </div>
+
+  <h2 data-n="三、">网络请求</h2>
+  <p>当你发送消息时，应用会把对话内容直接发送到你在设置里填写的模型服务地址（例如 DeepSeek 官方接口），以获取回复。</p>
+  <p>这个请求<strong>不经过我们的服务器</strong>，我们看不到你说了什么。</p>
+  <p>该服务商如何处理数据，适用其自身的隐私政策。</p>
+
+  <h2 data-n="四、">权限使用说明</h2>
+  <div class="card">
+    <ol>
+      <li><strong>网络权限</strong>：用于访问模型接口；</li>
+      <li><strong>剪贴板读取权限</strong>：仅在你点击「从剪贴板导入」时使用，用于读入你自己复制的人设文本；</li>
+      <li><strong>相册权限</strong>：仅在你点击「相册」或「添加表情」时使用，用于挑选图片；</li>
+      <li><strong>相机权限</strong>：仅在你点击「拍摄」时使用；</li>
+      <li><strong>后台运行权限</strong>：用于在你未打开应用时，让角色按你设置的频率主动发消息（可在系统设置中关闭）。</li>
+    </ol>
+  </div>
+  <p>以上权限都在你主动触发对应功能时才会申请，拒绝不影响其他功能。</p>
+
+  <h2 data-n="五、">数据删除</h2>
+  <p>在应用「设置」中可以：</p>
+  <div class="card">
+    <ol>
+      <li>清空聊天记录；</li>
+      <li>导出人设与记忆（导出为文件，便于你备份或迁移）；</li>
+      <li>清除全部数据 —— 删除人设、记忆、聊天记录、日记、表情包和 API Key，等同于恢复出厂。</li>
+    </ol>
+  </div>
+  <p>卸载应用会一并删除上述全部本地数据。</p>
+
+  <h2 data-n="六、">未成年人</h2>
+  <p>本应用不面向 14 周岁以下未成年人单独使用。若你未满 14 周岁，请在监护人陪同下使用。</p>
+
+  <h2 data-n="七、">联系方式</h2>
+  <p>如对本政策有疑问，可通过应用商店页面提供的开发者联系方式与我们联系。</p>
+
+  <h2 data-n="八、">政策更新</h2>
+  <p>政策若有变更，会在应用更新说明中告知，并在下次启动时重新征求你的同意。</p>
+
+  <footer>雨生 1.0.0 · 本地优先 · 数据留在你手里</footer>
+
+</div>
+</body>
+</html>
